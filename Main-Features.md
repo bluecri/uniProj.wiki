@@ -5,6 +5,7 @@
 ### ![Alt Text](https://media.giphy.com/media/BfatCbNb1i51ygxWnl/giphy.gif)
 > Player 위치 변경시 맵 변화 ( 빠른 화면 )
 ### ![Alt Text](https://media.giphy.com/media/g0gARU5TgaqjUgFNNI/giphy.gif)
+> Player가 보게 되는 block만 instantiate (from Object pool)
 ***
 ### - Coroutine Voxel Map Save & Load
 * Player 위치에 해당되는 voxel map을 주기적으로 load하며 지정한 범위를 벗어난 경우 save합니다.
@@ -12,7 +13,7 @@
 > Save : Prefab -> Memory -> File
 * 종료시 User inventory data, map을 저장합니다.
 ***
-### - Voxel destroy & Drop Item
+### - Voxel destroy & Drop item & Throw item
 * Voxel Hit시 block item을 drop합니다.
 ### ![Alt Text](https://media.giphy.com/media/13adGqeE3FItu213aT/giphy.gif)
 > drop Item 근접시 Item이 Player를 따라가며 일정 시간 뒤 획득
