@@ -1,12 +1,15 @@
 # Description
 ### Class Simple Description
-
-# GameManager
-> SceneManager - player
-> UI Manager
+***
+## GameManager
+> ### SceneManager - player
+> #### 
+> ### UI Manager
+> #### 
 > Tool Make Manual
-
-SceneManager
+> #### 
+***
+## SceneManager
 Instance - Mem - File
 LoadGeometryUpdateCorutine();
 SaveGeometryUpdateCorutine();
@@ -57,8 +60,19 @@ toolInventory
 madenInventory
 slot :
 
-shadow bug로 project move뒤 해결. 원인 못찾음.
-FSM
+gain
+game engine
+c#
+game programming pattern 필요성
+code 분리 및 Design pattern 필요
 
-not good
-code 분리, 설계 부족, game engine loop 내부이해 x(collsion, batching, shader, static-dynamic..., graphics 전반적인 이해 부족)
+problem
+최적화
+shadow bug로 project move뒤 해결. 원인 못찾음.
+git ignore 문제
+FSM
+file read write async needs
+code 분리
+game engine loop 내부 이해 x
+collsion, batching, shader, static-dynamic..., graphics 겉만 이해
+
