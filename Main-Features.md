@@ -9,8 +9,8 @@
 ***
 ### - Coroutine Voxel Map Save & Load
 * Player 위치에 해당되는 voxel map을 주기적으로 load하며 지정한 범위를 벗어난 경우 save합니다.
-> Load : Prefab <- Memory <- File
-> Save : Prefab -> Memory -> File
+> ### Load : Prefab <- Memory <- File
+> ### Save : Prefab -> Memory -> File
 * 종료시 User inventory data, map을 저장합니다.
 ***
 ### - Voxel destroy & Drop item & Throw item
