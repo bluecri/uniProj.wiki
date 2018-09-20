@@ -23,16 +23,16 @@
 ***
 ### - Make item with crafting recipe
 * 정해진 crafting recipe로 Item 생성
-![Alt Text](https://media.giphy.com/media/cNIm8o5FsC11gsvrzN/giphy.gif)
+### ![Alt Text](https://media.giphy.com/media/cNIm8o5FsC11gsvrzN/giphy.gif)
 > 새로운 아이템은 default image로 대체
 ***
 ### - Animation Controller
 * FSM을 이용한 animation
-![Alt Text](https://media.giphy.com/media/3ktSinAb6HTVr4l1ry/giphy.gif)
+### ![Alt Text](https://media.giphy.com/media/3ktSinAb6HTVr4l1ry/giphy.gif)
 > jump & walk & slide & mining
 ***
 ### - Distinct attack range
 * Camera raytracing dist with item
-![Alt Text](https://media.giphy.com/media/1xlo43bZuIXxpMGPbN/giphy.gif)
+### ![Alt Text](https://media.giphy.com/media/1xlo43bZuIXxpMGPbN/giphy.gif)
 > item 종류에 따른 attack 거리 조절
 ***
