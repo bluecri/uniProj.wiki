@@ -2,31 +2,31 @@
 ### Class Simple Description
 ***
 
-## GameManager (Empty singleton)
-> ### SceneManager
+#### GameManager (Empty singleton)
+> ##### SceneManager
 > ##### Load and save geometry
 > ##### Has Player instance
 > ##### CreateMap with PerlinNoise
 > ##### Instance <-> mem <-> file
 > ##### Add & delete block logic
-> ### UI Manager
+> ##### UI Manager
 > ##### Has Inventory and cursor inventory slot
 > Tool Make Manual
 > ##### crafting manual
 ***
 
-## Block structure
+#### Block structure
 > ###### bool isRender for sky
 > ###### int blockType code
 > ###### GameObject bindedGameObject
 >> ###### Block info is in block prefab
 
-## BlockMeshColorChange
+#### BlockMeshColorChange
 > ###### If hit block, change block color temporary
   
-## BlockPool block Gameobject pool
+#### BlockPool block Gameobject pool
   
-##### BlockPrefab
+#### BlockPrefab
 > ###### public GameObject m_geoPrefab; // cur prefab
 > ###### public int m_geoCode = 0; // 블록타입코드
 > ###### public int m_hp = 0;  // block destroyed if hp == 0
@@ -40,7 +40,7 @@
 > ###### public int m_unitDamage = 1;    //dmg to unit
   
 ***
-##### InputManager
+#### InputManager
 > ###### Get key input
 >> ###### Change camera (1인칭 / 3인칭) with 'P' Key
 >> ###### 1인칭 시점시 캐릭터 render off
@@ -48,7 +48,7 @@
 >> ###### jump with 'Space' Key
 >> ###### slide with 'F' Key
   
-##### ToolMakeManual
+#### ToolMakeManual
 >> ###### 조합식 저장
 >> ###### Dictionary<GenItemCode(int), ToolMakeEntryListWithItemCode(class)>
 >> ###### class ToolMakeEntryListWithItemCode = { ToolMakeEntry(list), GenItemCode(int) }
@@ -57,7 +57,7 @@
 ##### ItemPool & BlockPool
 >> ###### Object instantiate cost를 줄이기 위한 Object pool
   
-###### PlayerInventory
+#### PlayerInventory
 >> ###### Inventory 일반구성
 >> ###### * Canvas
 >> ###### ** Inventory Group GameObject
