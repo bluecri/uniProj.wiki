@@ -14,19 +14,22 @@
 > Tool Make Manual
 > ##### crafting manual
 ***
-
-#### Block structure
+######
+### Block structure
 > ###### bool isRender for sky
 > ###### int blockType code
 > ###### GameObject bindedGameObject
 >> ###### Block info is in block prefab
-
-#### BlockMeshColorChange
+***
+######
+### BlockMeshColorChange
 > ###### If hit block, change block color temporary
-  
-#### BlockPool block Gameobject pool
-  
-#### BlockPrefab
+***
+######
+### BlockPool block Gameobject pool
+***
+######
+### BlockPrefab
 > ###### public GameObject m_geoPrefab; // cur prefab
 > ###### public int m_geoCode = 0; // 블록타입코드
 > ###### public int m_hp = 0;  // block destroyed if hp == 0
@@ -38,9 +41,9 @@
 > ###### public float m_blockDigDistance = 1.5f;   //dmg to block
 > ###### public bool m_canAttack = true; //can dmg to unit
 > ###### public int m_unitDamage = 1;    //dmg to unit
-  
+######
 ***
-#### InputManager
+### InputManager
 > ###### Get key input
 >> ###### Change camera (1인칭 / 3인칭) with 'P' Key
 >> ###### 1인칭 시점시 캐릭터 render off
@@ -48,16 +51,16 @@
 >> ###### jump with 'Space' Key
 >> ###### slide with 'F' Key
   
-#### ToolMakeManual
+### ToolMakeManual
 >> ###### 조합식 저장
 >> ###### Dictionary<GenItemCode(int), ToolMakeEntryListWithItemCode(class)>
 >> ###### class ToolMakeEntryListWithItemCode = { ToolMakeEntry(list), GenItemCode(int) }
 >> ###### class ToolMakeEntry = { block index(int), itemCode(int), needItemNum(int) }
 ######
-##### ItemPool & BlockPool
+#### ItemPool & BlockPool
 >> ###### Object instantiate cost를 줄이기 위한 Object pool
-  
-#### PlayerInventory
+######
+### PlayerInventory
 >> ###### Inventory 일반구성
 >> ###### * Canvas
 >> ###### ** Inventory Group GameObject
@@ -66,4 +69,4 @@
 >> ###### **** ItemText
 
 >> ###### main(메인 인벤토리), fast(하단), tool(조합란), madenInventory(완성란)으로 구성.
-  
+######
