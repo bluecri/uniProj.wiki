@@ -15,7 +15,7 @@
 > ##### Voxel map generation with noise
 ***
 ####
-##Cons
+## Cons
 > ##### Unity 낮은 라이센스로 profiler를 사용 못함.
 > ##### Main thread에서 non async File IO 진행.
 > ##### Shadow가 나타나지 않는 버그. 새 프로젝트로 package 이전으로 해결하였으나 원인 못찾음.
