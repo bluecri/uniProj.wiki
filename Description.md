@@ -6,9 +6,9 @@
 > ### SceneManager
 > ##### Load and save geometry
 > ##### Has Player instance
->> ##### CreateMap with PerlinNoise
->> ##### Instance <-> mem <-> file
->> ##### Add & delete block logic
+> ##### CreateMap with PerlinNoise
+> ##### Instance <-> mem <-> file
+> ##### Add & delete block logic
 > ### UI Manager
 > ##### Has Inventory and cursor inventory slot
 > Tool Make Manual
