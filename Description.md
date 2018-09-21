@@ -2,7 +2,7 @@
 ### Class Simple Description
 ***
 
-#### GameManager (Empty singleton)
+### GameManager (Empty singleton)
 > ##### SceneManager
 > ##### Load and save geometry
 > ##### Has Player instance
