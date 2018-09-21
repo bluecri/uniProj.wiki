@@ -1,5 +1,5 @@
 # Introduction
-### Voxel Map and basic character movement
+### Voxel Map and basic Unity Project [about 3 week]
 ####
 * #### [Main Features](https://github.com/bluecri/uniProj/wiki/Main-Features "Main Features") : Features with gifs
 * #### [Description](https://github.com/bluecri/uniProj/wiki/Description "Description") : Simple class description
