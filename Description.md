@@ -3,16 +3,16 @@
 ***
 
 ### GameManager (Empty singleton)
-> ##### SceneManager
-> ##### Load and save geometry
-> ##### Has Player instance
-> ##### CreateMap with PerlinNoise
-> ##### Instance <-> mem <-> file
-> ##### Add & delete block logic
-> ##### UI Manager
-> ##### Has Inventory and cursor inventory slot
-> Tool Make Manual
-> ##### crafting manual
+> #### SceneManager
+>> ##### Load and save geometry
+>> ##### Has Player instance
+>> ##### CreateMap with PerlinNoise
+>> ##### Instance <-> mem <-> file
+>> ##### Add & delete block logic
+> #### UI Manager
+>> ##### Has Inventory and cursor inventory slot
+> #### Tool Make Manual
+>> ##### crafting manual
 ***
 ######
 ### Block structure
@@ -50,18 +50,21 @@
 >> ###### inventory open/close with 'I' Key
 >> ###### jump with 'Space' Key
 >> ###### slide with 'F' Key
-  
+######
+*** 
 ### ToolMakeManual
->> ###### 조합식 저장
->> ###### Dictionary<GenItemCode(int), ToolMakeEntryListWithItemCode(class)>
->> ###### class ToolMakeEntryListWithItemCode = { ToolMakeEntry(list), GenItemCode(int) }
->> ###### class ToolMakeEntry = { block index(int), itemCode(int), needItemNum(int) }
+> ###### 조합식 저장
+> ###### Dictionary<GenItemCode(int), ToolMakeEntryListWithItemCode(class)>
+> ###### class ToolMakeEntryListWithItemCode = { ToolMakeEntry(list), GenItemCode(int) }
+> ###### class ToolMakeEntry = { block index(int), itemCode(int), needItemNum(int) }
 ######
+***
 #### ItemPool & BlockPool
->> ###### Object instantiate cost를 줄이기 위한 Object pool
+> ###### Object instantiate cost를 줄이기 위한 Object pool
 ######
+***
 ### PlayerInventory
->> ###### Inventory 일반구성
+> ###### Inventory 일반구성
 >> ###### * Canvas
 >> ###### ** Inventory Group GameObject
 >> ###### *** Slots(ImageUIEvent)
